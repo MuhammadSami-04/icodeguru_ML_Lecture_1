@@ -1,0 +1,6 @@
+{
+  "name": "Machine Learning Basics",
+  "description": "An interactive, modern, and premium educational web application for teaching Machine Learning concepts visually with diagrams, animations, and a quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
